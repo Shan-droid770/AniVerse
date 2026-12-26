@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>com.sahanofc.aniverse</id>
+    <version>1.0.0</version>
+    <title>AniVerse</title>
+    <authors>Sahan Dissanayaka | SAHAN OFC</authors>
+    <owners>SAHAN OFC</owners>
+    <licenseUrl>https://github.com/Shan-droid770/AniVerse/blob/main/LICENSE.md</licenseUrl>
+    <projectUrl>https://github.com/Shan-droid770/AniVerse</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/Shan-droid770/AniVerse/main/assets/images/logo.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <packageSourceUrl>https://github.com/Shan-droid770/AniVerse/tree/main/chocolatey</packageSourceUrl>
+    <docsUrl>https://github.com/Shan-droid770/AniVerse/wiki</docsUrl>
+    <bugTrackerUrl>https://github.com/Shan-droid770/AniVerse/issues</bugTrackerUrl>
+    <description>An open-source, cross-platform desktop app for streaming and tracking anime, manga, and novels across multiple services (AL, MAL, SIMKL).</description>
+    <summary>Cross-platform anime, manga, novel, movies and series streaming and tracking app.</summary>
+    <releaseNotes>https://github.com/Shan-droid770/AniVerse/releases/tag/v1.0.0</releaseNotes>
+    <tags>anime manga novel movie series tvshows streaming tracking cross-platform</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

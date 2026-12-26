@@ -1,0 +1,4 @@
+First AniVerse release.
+
+- New name, icon and app ID (com.sahanofc.aniverse)
+- Based on AnymeX v3.2.3 by RyanYuuki (MIT License)

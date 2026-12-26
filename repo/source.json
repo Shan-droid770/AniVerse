@@ -1,0 +1,55 @@
+{
+  "name": "AniVerse",
+  "identifier": "com.sahanofc.aniverse",
+  "headerURL": "https://raw.githubusercontent.com/Shan-droid770/AniVerse/refs/heads/main/repo/images/headers/source_header.webp",
+  "website": "https://github.com/Shan-droid770/AniVerse",
+  "iconURL": "https://raw.githubusercontent.com/Shan-droid770/AniVerse/refs/heads/main/repo/images/icons/aniverse.webp",
+  "subtitle": "Your new favourite tracking and management tool",
+  "description": "This is the official source for AniVerse.\n\nFor full details, check the GitHub repository:\nhttps://github.com/Shan-droid770/AniVerse",
+  "tintColor": "7C5CFF",
+  "apps": [
+    {
+      "beta": false,
+      "name": "AniVerse",
+      "bundleIdentifier": "com.sahanofc.aniverse",
+      "developerName": "Sahan Dissanayaka | SAHAN OFC",
+      "subtitle": "Multiservice tracking client",
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T00:00:00Z",
+      "versionDescription": "First AniVerse release.",
+      "downloadURL": "https://github.com/Shan-droid770/AniVerse/releases/download/v1.0.0/AniVerse-iOS-v1.0.0.ipa",
+      "localizedDescription": "AniVerse is a multiservice tracking client, with AniList, MyAnimeList & Simkl support!",
+      "iconURL": "https://raw.githubusercontent.com/Shan-droid770/AniVerse/refs/heads/main/repo/images/icons/aniverse.webp",
+      "tintColor": "7C5CFF",
+      "category": "entertainment",
+      "size": 91007343,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Shan-droid770/AniVerse/refs/heads/main/repo/images/screenshots/image_0.webp",
+        "https://raw.githubusercontent.com/Shan-droid770/AniVerse/refs/heads/main/repo/images/screenshots/image_1.webp",
+        "https://raw.githubusercontent.com/Shan-droid770/AniVerse/refs/heads/main/repo/images/screenshots/image_2.webp"
+      ],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.developer.associated-domains"
+          },
+          {
+            "name": "com.apple.developer.usernotifications.communication"
+          },
+          {
+            "name": "keychain-access-groups"
+          },
+          {
+            "name": "aps-environment"
+          },
+          {
+            "name": "com.apple.developer.networking.wifi-info"
+          }
+        ],
+        "privacy": []
+      }
+    }
+  ],
+  "news": []
+}
